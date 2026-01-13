@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Flex Message Preview</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    h2 {
+      margin-bottom: 10px;
+    }
+    pre {
+      background: #111;
+      color: #0f0;
+      padding: 20px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Flex Message JSON</h2>
+
+<pre>{
+  "type": "carousel",
+  "contents": [
+    {
+      "type": "bubble",
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "image",
+            "url": "https://img5.pic.in.th/file/secure-sv1/dba5e02ae7ed15bde9e751a0e7a7dc30.png",
+            "size": "full",
+            "animated": true,
+            "aspectMode": "cover",
+            "aspectRatio": "2.3:3"
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "uri",
+              "uri": "http://linecorp.com/",
+              "label": " "
+            },
+            "position": "absolute",
+            "offsetTop": "85%",
+            "offsetStart": "15%",
+            "offsetEnd": "18%"
+          }
+        ],
+        "paddingAll": "none"
+      }
+    },
+    {
+      "type": "bubble",
+      "hero": {
+        "type": "image",
+        "url": "https://storage.naiin.com/system/application/bookstore/resource/product/202306/583056/1000260464_front_XXL.jpg",
+        "size": "full",
+        "aspectMode": "cover",
+        "aspectRatio": "2.9:3"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "backgroundColor": "#9370DB",
+        "contents": [
+          {
+            "type": "text",
+            "text": "ชื่อหนังสือ",
+            "weight": "bold",
+            "color": "#4A148C"
+          },
+          {
+            "type": "text",
+            "text": "แนะนำโดย : ",
+            "size": "sm",
+            "color": "#6A1B9A"
+          }
+        ]
+      }
+    }
+  ]
+}</pre>
+
+</body>
+</html>
